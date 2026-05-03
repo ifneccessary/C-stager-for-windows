@@ -9,9 +9,9 @@
 
 
 
-const char* HOST ="192.168.178.71"; // configurable
-const INTERNET_PORT PORT= 4444; // configurable 
-
+const char* HOST ="192.168.178.71"; // configurable (for demonstration)
+const INTERNET_PORT PORT= 4444; // configurable     (for demonstration)
+ 
 
 bool isSystemProc(char* name){
 const static char* ignoreList[] = {
